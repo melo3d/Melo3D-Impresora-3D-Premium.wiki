@@ -1,0 +1,3 @@
+Melo3D es una impresora 3D **premium** , completamente ensamblada, calibrada, y lista para imprimir. Derivada de la galardonada **Original Prusa i3 Mk3S**, pero en vez de tener una pantalla monocromática con una perilla, cuenta con una  **pantalla táctil de 7 pulgadas**, conectada a un **Raspberry Pi 3**, con **AstroPrint**, el cual permite controlar la impresora de manera remota a travez de un navegador web o una **app para iOS/Android**.
+
+Cuenta con **garantía de 1 año** y todas las impresoras 3D son entregadas con curso de capacitación de 4 horas en persona, donde el usuario aprende acerca de su nueva impresora 3D, incluyendo mantenimiento básico, solución de problemas técnicos, y modelado básico 3D.
