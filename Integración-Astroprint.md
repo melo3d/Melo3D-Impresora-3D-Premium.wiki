@@ -1,0 +1,1 @@
+Con la integración de AstroPrint puede monitorear su impresora de forma remota; Obtenga notificaciones push directamente en su teléfono inteligente, vea su historial de impresión y análisis, ¡y mucho más!
