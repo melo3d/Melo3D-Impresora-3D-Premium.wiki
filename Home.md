@@ -2,7 +2,7 @@ Melo3D es una impresora 3D **premium** , completamente ensamblada, calibrada, y 
 
 Cuenta con **garantía de 1 año** y todas las impresoras 3D son entregadas con curso de capacitación de 4 horas en persona, donde el usuario aprende acerca de su nueva impresora 3D, incluyendo mantenimiento básico, solución de problemas técnicos, y modelado básico 3D.
 
-Contenido
+**Contenido**
 
 [Impresora 3D Premium](https://github.com/melo3d/Melo3D-Impresora-3D-Premium/wiki/Impresora-3D-Premium)
 
