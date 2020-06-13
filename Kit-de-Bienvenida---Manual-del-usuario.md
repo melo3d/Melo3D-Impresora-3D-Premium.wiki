@@ -48,3 +48,18 @@ Licencia gratuita de 3 años para estudiantes, profesores y start-ups.
 * Cómo diseñar una placa con nombre en 3D vía TinkerCad via web-browser y enviar a imprimir a la máquina
 * Generar G-Code, ETC
 
+### Videos Instructivos
+
+* Lo básico de la impresión 3D
+https://www.youtube.com/watch?v=nb-Bzf4nQdE
+
+* Básico seguna parte
+https://www.youtube.com/watch?v=b9HSmHZHM4k
+
+* El mayor dolor en la impresión 3D - Hotend Clogs & Jams
+https://www.youtube.com/watch?v=fzWj6adWc-Y
+
+
+
+
+
