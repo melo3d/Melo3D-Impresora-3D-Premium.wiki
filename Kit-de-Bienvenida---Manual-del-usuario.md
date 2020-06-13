@@ -8,7 +8,7 @@ La impresora Melo3D viene lista para imprimir; la impresora es entregada complet
 
 Este es el software que se utilizara en la capacitación; por favor instale el software antes de la entrega.
 
-**Crear cuenta con AstroPrint***
+**Crear cuenta con AstroPrint**
 * https://cloud.astroprint.com/account/signup
 **Descargar Astroprint Mobile en Apple App store o Google Play store**
 * https://www.astroprint.com/products/p/astroprint-mobile
