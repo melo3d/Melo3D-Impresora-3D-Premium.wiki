@@ -1,4 +1,4 @@
-Paquete de Bienvenida
+# Kit de Bienvenida - Manual del usuario
 
 Hola! Mi nombre es Julián Melo y soy el fundador/CEO de Melo3D. Nosotros ensamblamos impresoras 3D premium y ofrecemos servicios de --- en Los Ángeles, California y Bogotá,  Colombia.
 
