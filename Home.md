@@ -4,4 +4,10 @@ Cuenta con **garantía de 1 año** y todas las impresoras 3D son entregadas con 
 
 Contenido
 
+[Impresora 3D Premium](https://github.com/melo3d/Melo3D-Impresora-3D-Premium/wiki/Impresora-3D-Premium)
+
 [Especificaciones Técnicas](https://github.com/melo3d/Melo3D-Impresora-3D-Premium/wiki/Especificaciones-T%C3%A9cnicas)
+
+[Integración Astroprint](https://github.com/melo3d/Melo3D-Impresora-3D-Premium/wiki/Integraci%C3%B3n-Astroprint)
+
+[Kit de Bienvenida - Manual del usuario](https://github.com/melo3d/Melo3D-Impresora-3D-Premium/wiki/Kit-de-Bienvenida---Manual-del-usuario)
