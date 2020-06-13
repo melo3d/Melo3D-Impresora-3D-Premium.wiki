@@ -19,15 +19,15 @@ Este es el software que se utilizara en la capacitación; por favor instale el s
 
 * https://www.prusa3d.com/slic3r-prusa-edition/
 
+### Crear cuenta en Tinkercad
+
+* https://www.tinkercad.com/join
+
 ### Opcional: Descargar e instalar AutoDesk Fusion 360
 
 * https://www.autodesk.com/products/fusion-360/students-teachers-educators
 
 Licencia gratuita de 3 años para estudiantes, profesores y start-ups.
-
-### Crear cuenta en Tinkercad
-
-* https://www.tinkercad.com/join
 
 ## Capacitación
 
