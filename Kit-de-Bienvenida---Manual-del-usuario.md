@@ -8,17 +8,18 @@ La impresora Melo3D viene lista para imprimir; la impresora es entregada complet
 
 Este es el software que se utilizara en la capacitación; por favor instale el software antes de la entrega.
 
-* Crear cuenta con AstroPrint
+**Crear cuenta con AstroPrint***
 * https://cloud.astroprint.com/account/signup
-* Descargar Astroprint Mobile en Apple App store o Google Play store
+**Descargar Astroprint Mobile en Apple App store o Google Play store**
 * https://www.astroprint.com/products/p/astroprint-mobile
-* Descargar e instalar Slic3rPE
+**Descargar e instalar Slic3rPE**
 * https://www.prusa3d.com/slic3r-prusa-edition/
-* Descargar e instalar AutoDesk Fusion 360.
+**Descargar e instalar AutoDesk Fusion 360**
 * https://www.autodesk.com/products/fusion-360/students-teachers-educators
-* Licencia gratuita de 3 años para estudiantes, profesores y start-ups.
 
-## Capacitacion
+Licencia gratuita de 3 años para estudiantes, profesores y start-ups.
+
+## Capacitación
 
 ### Temas 
 
